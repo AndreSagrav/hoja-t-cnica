@@ -1,0 +1,29 @@
+{
+  "buildId": "431fbb46388e08de",
+  "appVersion": "1.2.3",
+  "builtAt": "2026-12-05T15:01:48.241Z",
+  "files": [
+    "assets/impuestos-correo-4569ff27.js",
+    "assets/impuestos-declaraciones-2351c1d8.js",
+    "assets/impuestos-fd0581a6.js",
+    "assets/impuestos-gastos-1f538419.js",
+    "assets/impuestos-ingresos-bf392b93.js",
+    "assets/index-00efcaef.js",
+    "assets/index-0d83f75a.js",
+    "assets/index-23cc54d9.css",
+    "assets/index-255b91a5.js",
+    "assets/index-3f6bed0d.js",
+    "assets/index-db76ede0.js",
+    "assets/index-f9df8a09.js",
+    "assets/logo.png",
+    "assets/tax-data-dbbdf5a1.js",
+    "assets/web-6c79b525.js",
+    "assets/web-d8d0d747.js",
+    "icon-512.png",
+    "index.html",
+    "manifest.json",
+    "serviflux-3d.png",
+    "sw.js",
+    "taktica-3d.png"
+  ]
+}

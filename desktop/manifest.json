@@ -1,0 +1,46 @@
+{
+  "name": "TakTica — Plataforma de Gestión",
+  "short_name": "TakTica",
+  "description": "Plataforma Integral de Gestión, Órdenes de Trabajo y Facturación",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#07162c",
+  "background_color": "#07162c",
+  "categories": [
+    "business",
+    "productivity"
+  ],
+  "icons": [
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Nueva Orden de Trabajo",
+      "short_name": "Nueva OT",
+      "url": "./#/documentos/nuevo/orden",
+      "icons": [
+        {
+          "src": "./icon-512.png",
+          "sizes": "512x512"
+        }
+      ]
+    },
+    {
+      "name": "Nueva Cotización",
+      "short_name": "Nueva COT",
+      "url": "./#/documentos/nuevo/cotizacion",
+      "icons": [
+        {
+          "src": "./icon-512.png",
+          "sizes": "512x512"
+        }
+      ]
+    }
+  ]
+}
