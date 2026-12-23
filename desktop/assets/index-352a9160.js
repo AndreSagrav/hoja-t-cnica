@@ -1,0 +1,1 @@
+import{_ as e}from"./index-adbe2a6e.js";import{r as p}from"./index-d006cd5b.js";const i=p("App",{web:()=>e(()=>import("./web-f78c800f.js"),["./web-f78c800f.js","./index-d006cd5b.js"],import.meta.url).then(r=>new r.AppWeb)});export{i as App};

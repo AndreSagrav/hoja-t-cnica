@@ -1,0 +1,1 @@
+import{_ as r}from"./index-81f33fa8.js";import{r as t}from"./index-d006cd5b.js";const p=t("SplashScreen",{web:()=>r(()=>import("./web-662423ad.js"),["./web-662423ad.js","./index-d006cd5b.js"],import.meta.url).then(e=>new e.SplashScreenWeb)});export{p as SplashScreen};
